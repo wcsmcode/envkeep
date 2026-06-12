@@ -1,0 +1,15 @@
+{
+  "name": "envkeep",
+  "version": "1.0.0",
+  "description": "Minimalist local-first .env encryptor",
+  "main": "src/core.js",
+  "bin": {
+    "envk": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "commander": "^11.1.0"
+  }
+}
